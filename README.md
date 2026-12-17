@@ -1,5 +1,7 @@
 # Virtual Concierge
 
+[![Buy me a coffee](https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=&slug=lucavgobbi&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff)](https://www.buymeacoffee.com/lucavgobbi)
+
 A cloud-based virtual concierge that replaces traditional physical intercom keypads. Tenants call a phone number, enter a 5-digit code, and the system sends a DTMF tone to open the door — all managed through an admin dashboard.
 
 Built with [Next.js](https://nextjs.org) 14 (App Router), [Supabase](https://supabase.com) (PostgreSQL + Auth), [Twilio](https://twilio.com) (Voice IVR), and deployed on [Vercel](https://vercel.com).

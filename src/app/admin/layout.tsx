@@ -73,6 +73,15 @@ export default async function AdminLayout({
           >
             github.com/lucavgobbi
           </a>
+          {" | "}
+          <a
+            href="https://www.buymeacoffee.com/lucavgobbi"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline underline-offset-2 hover:text-foreground"
+          >
+            Buy me a coffee
+          </a>
         </footer>
       </div>
     </div>
